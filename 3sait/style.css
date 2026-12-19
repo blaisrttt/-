@@ -1,0 +1,395 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  color: #292929;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  position: relative;
+  width: 100vw;
+  height: 12vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.top-bar {
+  width: 74vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 2vw;
+  color: #01996d;
+}
+
+.main-menu {
+  display: flex;
+  gap: 4vw;
+}
+
+.main-menu a {
+  font-size: 1rem;
+}
+
+.main-menu a:hover {
+  color: #01996d;
+}
+
+.user-actions {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+}
+
+.link-login {
+  font-size: 1rem;
+}
+
+.cta-primary,
+.cta-secondary {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #01996d;
+  color: #ffffff;
+  font-size: 1rem;
+  border-radius: 5px;
+}
+
+.cta-primary {
+  width: 150px;
+  height: 46px;
+}
+
+.cta-secondary {
+  width: 185px;
+  height: 55px;
+}
+
+.cta-primary:hover,
+.cta-secondary:hover {
+  background-color: #017a58;
+}
+
+/* ---------- BANNER ---------- */
+.banner {
+  position: relative;
+  width: 100vw;
+  height: 90vh;
+  background-image: url(777.png);
+  background-size: cover;
+  background-position: center right;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.banner-inner {
+  position: relative;
+  left: 14vw;
+  top: -3vh;
+  width: 25vw;
+  display: flex;
+  flex-direction: column;
+  gap: 4vh;
+}
+
+.banner h1 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 3vw;
+  color: #01996d;
+}
+
+.banner-text {
+  font-size: 1rem;
+  color: #484848;
+}
+
+/* ---------- WORKFLOW ---------- */
+.workflow {
+  position: relative;
+  width: 70vw;
+  height: 150vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8vh;
+}
+
+.workflow-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.workflow-caption {
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+}
+
+.eyebrow {
+  font-size: 1vw;
+  color: #424242;
+}
+
+.section-title {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 3vw;
+  color: #01996d;
+}
+
+.workflow-lead {
+  width: 35vw;
+  font-size: 1rem;
+  color: #424242;
+}
+
+.phases {
+  display: flex;
+  justify-content: space-between;
+  gap: 4vw;
+}
+
+.phase-a,
+.phase-b,
+.phase-c {
+  position: relative;
+  width: 20vw;
+  display: flex;
+  flex-direction: column;
+  gap: 4vh;
+}
+
+.phase-b {
+  top: 16vh;
+}
+
+.phase-c {
+  top: 4vh;
+}
+
+.phase-header {
+  position: relative;
+  height: 14vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.phase-number {
+  position: relative;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  font-family: Georgia, serif;
+  font-size: 8vw;
+  color: rgb(5, 148, 107);
+}
+
+.phase-header h3 {
+  position: relative;
+  top: -6vh;
+  left: 5vw;
+  z-index: 2;
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 2vw;
+  color: #000000;
+}
+
+.phase-desc {
+  font-size: 1vw;
+  color: #424242;
+}
+
+.phase-image {
+  width: 20vw;
+  height: 45vh;
+  object-fit: cover;
+  border-radius: 1vw;
+}
+
+/* ---------- CASE STUDY ---------- */
+.case-study {
+  position: relative;
+  width: 100vw;
+  height: 85vh;
+  background-color: #245852;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4vw;
+}
+
+.case-info {
+  width: 30vw;
+  display: flex;
+  flex-direction: column;
+  gap: 4vh;
+}
+
+.case-title {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 3vw;
+  color: #ffffff;
+}
+
+.case-text {
+  font-size: 1vw;
+  color: #ffffff;
+}
+
+.case-player {
+  position: relative;
+  width: 45vw;
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.case-cover {
+  position: relative;
+  z-index: 1;
+  width: 45vw;
+  height: 50vh;
+  object-fit: cover;
+  border-radius: 1vw;
+}
+
+.case-play-btn {
+  position: relative;
+  top: -28vh;
+  z-index: 2;
+  width: 65px;
+  height: 65px;
+  min-height: 65px;
+  border-radius: 50px;
+  color: #ffffff;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ---------- SHOWCASE ---------- */
+.showcase {
+  position: relative;
+  width: 70vw;
+  height: 90vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5vw;
+}
+
+.showcase-visual {
+  position: relative;
+  width: 35vw;
+  height: 60vh;
+}
+
+.showcase-back {
+  position: relative;
+  left: 3vw;
+  z-index: 1;
+  width: 30vw;
+  height: 50vh;
+  background-color: rgb(204, 235, 226);
+  border-radius: 1vw;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.showcase-photo {
+  height: 50vh;
+  object-fit: cover;
+}
+
+.showcase-card {
+  position: relative;
+  top: -23vh;
+  left: 0;
+  z-index: 2;
+  width: 15vw;
+  height: auto;
+  object-fit: cover;
+}
+
+.showcase-info {
+  width: 30vw;
+  display: flex;
+  flex-direction: column;
+  gap: 3vh;
+}
+
+.showcase-text {
+  font-size: 1rem;
+  color: #484848;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  position: relative;
+  width: 100vw;
+  height: 50vh;
+  background-color: #245852;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5vh;
+}
+
+.footer-brand {
+  position: relative;
+  left: 14vw;
+  width: 10vw;
+  font-size: 2vw;
+  color: #ffffff;
+}
+
+.footer-nav {
+  position: relative;
+  left: 14vw;
+  width: 15vw;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4vh;
+}
+
+.footer-nav a {
+  font-size: 1vw;
+  color: #ffffff;
+}
+
+.footer-nav a:hover {
+  color: #01996d;
+}
