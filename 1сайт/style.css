@@ -1,0 +1,208 @@
+body {
+    background-color: #222831;
+    color: #EEEEEE;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    width: 1100px;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+h2 {
+    font-size: 50px;
+}
+
+.cyan {
+    color: #00ADB5;
+}
+
+.header, .slide, .works, .footer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*стр1*/
+.header {
+    border-bottom: 1px solid #393E46;
+}
+
+.header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 35px;
+}
+
+.menu-btn {
+    background: 0;
+    border: 0;
+    color: #EEEEEE;
+    font-size: 16px;
+}
+
+.slide {
+    border-bottom: 1px solid #393E46;
+}
+
+.block {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    min-height: 660px;
+}
+
+.left, .right, .form-group {
+    flex: 1;
+}
+
+.left, .right {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.first {
+    min-height: 520px;
+}
+
+.first .right {
+    min-height: 400px;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+/*стр2*/
+.text {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.about {
+    align-items: flex-start;
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    border-top: 20px solid transparent;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    background-color: #00ADB5;
+    color: #EEEEEE;
+    border: 0;
+    border-radius: 20px;
+    height: 44px;
+    min-width: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.gray {
+    background-color: #393E46;
+}
+
+.arrow {
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    text-align: center;
+    font-size: 24px;
+    background-color: #393E46;
+}
+
+/*стр3*/
+.works {
+    background-image: url("задник.png");
+    min-height: 720px;
+    justify-content: center;
+    border-bottom: 1px solid #393E46;
+}
+
+.works .container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.works-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.work-img {
+    width: 30%;
+    border-radius: 12px;
+}
+
+/*стр4*/
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.block form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.field {
+    box-sizing: border-box;
+    width: 100%;
+    border: 14px solid #393E46;
+    border-radius: 8px;
+    background-color: #393E46;
+    color: #EEEEEE;
+    font-family: Arial, sans-serif;
+    resize: none;
+}
+
+.footer {
+    min-height: 180px;
+    justify-content: center;
+}
+
+.footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+}
+
+.footer-menu {
+    display: flex;
+    justify-content: center;
+}
+
+.terms {
+    width: calc(100% - 80px);
+    text-align: right;
+}
