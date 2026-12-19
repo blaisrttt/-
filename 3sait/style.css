@@ -21,7 +21,7 @@ main {
   align-items: center;
 }
 
-/* ---------- HEADER ---------- */
+/*главная*/
 header {
   position: relative;
   width: 100vw;
@@ -92,7 +92,7 @@ header {
   background-color: #017a58;
 }
 
-/* ---------- BANNER ---------- */
+/*banner*/
 .banner {
   position: relative;
   width: 100vw;
@@ -127,7 +127,7 @@ header {
   color: #484848;
 }
 
-/* ---------- WORKFLOW ---------- */
+/*workflow*/
 .workflow {
   position: relative;
   width: 70vw;
@@ -233,7 +233,7 @@ header {
   border-radius: 1vw;
 }
 
-/* ---------- CASE STUDY ---------- */
+/*case-study*/
 .case-study {
   position: relative;
   width: 100vw;
@@ -297,7 +297,7 @@ header {
   align-items: center;
 }
 
-/* ---------- SHOWCASE ---------- */
+/*showcase*/
 .showcase {
   position: relative;
   width: 70vw;
@@ -355,7 +355,7 @@ header {
   color: #484848;
 }
 
-/* ---------- FOOTER ---------- */
+/*футер*/
 footer {
   position: relative;
   width: 100vw;
